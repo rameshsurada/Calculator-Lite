@@ -1,12 +1,33 @@
-# React + Vite
+# Scientific Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive scientific calculator built with React and styled using CSS. It supports basic arithmetic, scientific functions (sin, cos, tan, ln, log, powers, roots, factorials), and features a clean dark theme with neon green accents.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Demo
 
-## Expanding the ESLint configuration
+Check out the live demo here: [Scientific Calculator Live Demo](https://calculator-lite-neon.vercel.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Screenshot 2025-08-03 at 12 28 42 PM](https://github.com/user-attachments/assets/1a800412-3cfd-4118-8048-ac3b0a40d7a7)
+
+
+---
+
+## Features
+
+- Basic operations: addition, subtraction, multiplication, division
+- Scientific functions: sine, cosine, tangent, natural log, base-10 log, power, square root, factorial
+- Real-time expression evaluation with error handling
+- Responsive design for desktop and mobile devices
+- Dark theme with clean ui
+- Easy-to-use UI with clear display of expression and results
+- Buttons for clear (AC), delete (DEL), and equals (=)
+
+---
+
+## Technologies Used
+
+- React (functional components and hooks)
+- CSS for styling and responsive layout
+---
+
