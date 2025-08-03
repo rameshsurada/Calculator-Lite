@@ -24,14 +24,12 @@ body {
 }
 
 .heading {
-  font-size: 2rem;           /* Medium-large size */
-  font-weight: 600;          /* Semi-bold */
-  color: #e6c804;            /* Neon green accent */
-  text-align: center;        /* Centered text */
-  margin-bottom: 1rem;       /* Space below */
-  
-  letter-spacing: 0.05em;    /* Slight spacing */
-  user-select: none;         /* Prevent text selection */
+  font-size: 2rem;           
+  font-weight: 600;  
+  color: #e6c804;            
+  text-align: center;    
+  margin-bottom: 1rem; 
+  letter-spacing: 0.05em; 
 }
 
 .App {
